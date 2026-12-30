@@ -1,28 +1,23 @@
 {
-  "name": "Smart Assistant Pro — Factory Lab",
+  "name": "Smart Assistant Pro × Factory Lab",
   "short_name": "SmartAssist",
-  "description": "سوپرآپ هوش مصنوعی دانشجویی، کدنویسی و انجام پروژه مهندسی فاکتوری لاب در تلگرام",
+  "description": "سوپرآپ رسمی هوش مصنوعی دانشجویی، کدنویسی و انجام پروژه مهندسی فاکتوری لاب",
   "lang": "fa-IR",
   "dir": "rtl",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#060b18",
-  "theme_color": "#0b1120",
+  "background_color": "#040611",
+  "theme_color": "#040611",
   "icons": [
     {
-      "src": "/assets/icon-192.png",
+      "src": "/assets/bot-logo-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/assets/icon-512.png",
+      "src": "/assets/bot-logo-512.png",
       "sizes": "512x512",
       "type": "image/png"
-    },
-    {
-      "src": "/assets/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
     }
   ]
 }

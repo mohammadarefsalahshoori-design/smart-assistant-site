@@ -8,7 +8,15 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://factorylab-assistant.netlify.app/assets/og-cover.png</image:loc>
-      <image:title>Smart Assistant Pro — Factory Lab Telegram AI SuperApp</image:title>
+      <image:title>Smart Assistant Pro by Factory Lab</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://factorylab-assistant.netlify.app/assets/bot-logo-512.png</image:loc>
+      <image:title>Smart Assistant Pro 3D Official Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://factorylab-assistant.netlify.app/assets/factorylab-logo.png</image:loc>
+      <image:title>Factory Lab Intelligent Systems Official Logo</image:title>
     </image:image>
   </url>
 </urlset>
