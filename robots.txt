@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://mohammadarefsalahshoori-design.github.io/smart-assistant-site/sitemap.xml
+Disallow: /404.html
+
+Sitemap: https://factorylab-assistant.netlify.app/sitemap.xml
