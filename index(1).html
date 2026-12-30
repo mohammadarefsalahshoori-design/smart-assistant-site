@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Assistant Pro × Factory Lab | ربات هوش مصنوعی دانشجویی، کدنویسی و انجام پروژه مهندسی</title>
+  <meta name="description" content="سوپرآپ رسمی فاکتوری لاب (Factory Lab): ربات هوش مصنوعی Smart Assistant Pro برای تبدیل عکس جزوه به Word و PDF فارسی، استودیو کدنویسی Python/C++/Arduino/PLC و انجام تخصصی پروژه‌های Altium، SolidWorks، پرینت سه‌بعدی و Premiere با قرارداد دیجیتال SHA-256." />
+  <meta name="keywords" content="Smart Assistant Pro, Factory Lab, فاکتوری لاب, factorylab_ir, ربات هوش مصنوعی تلگرام, تبدیل عکس جزوه به ورد, انجام پروژه PLC دلتا, طراحی برد Altium, پروژه آردوینو, پروژه سالیدورک, پرینت سه بعدی, ادیت ویدیو پریمیر" />
+  <meta name="author" content="Factory Lab — Intelligent Systems" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#040611" />
+  <link rel="canonical" href="https://factorylab-assistant.netlify.app/" />
+
+  <!-- مرحله تایید Google Search Console: کد content را جایگزین متن زیر کنید -->
+  <meta name="google-site-verification" content="d5ElKDQJ-8OjT4fuB6yTIUriZTCEo9aNnaLAHY96FTw" />
+
+  <!-- Official Bot Logo Favicons & PWA Manifest -->
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/bot-logo-192.png" />
+  <link rel="apple-touch-icon" href="/assets/bot-logo-192.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Open Graph / Telegram & Instagram Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Factory Lab — Smart Assistant Pro" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:title" content="Smart Assistant Pro × Factory Lab | سوپرآپ هوش مصنوعی و پروژه مهندسی" />
+  <meta property="og:description" content="تست رایگان بدون فیلترشکن! جزوه‌ساز Word/PDF، استودیو کدنویسی AI، گردونه شانس و انجام پروژه مهندسی با قرارداد دیجیتال رسمی در تلگرام." />
+  <meta property="og:url" content="https://factorylab-assistant.netlify.app/" />
+  <meta property="og:image" content="https://factorylab-assistant.netlify.app/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Smart Assistant Pro by Factory Lab — Telegram AI SuperApp" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Smart Assistant Pro × Factory Lab" />
+  <meta name="twitter:description" content="سوپرآپ هوش مصنوعی، کدنویسی، جزوه‌ساز Word/PDF و انجام پروژه مهندسی در تلگرام." />
+  <meta name="twitter:image" content="https://factorylab-assistant.netlify.app/assets/og-cover.png" />
+
+  <!-- Google Fonts with preconnect + display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Lalezar&family=Rubik:wght@500;700&family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/style.css?v=12.0" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://factorylab-assistant.netlify.app/#organization",
+      "name": "Factory Lab — Intelligent Systems (فاکتوری لاب)",
+      "alternateName": [
+        "Factory Lab",
+        "فاکتوری لاب",
+        "factorylab_ir"
+      ],
+      "url": "https://factorylab-assistant.netlify.app/",
+      "logo": "https://factorylab-assistant.netlify.app/assets/factorylab-logo.png",
+      "sameAs": [
+        "https://t.me/Factory_Lab",
+        "https://instagram.com/factorylab_ir",
+        "https://t.me/ArefSmartAssist_bot"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://factorylab-assistant.netlify.app/#website",
+      "url": "https://factorylab-assistant.netlify.app/",
+      "name": "Smart Assistant Pro — Factory Lab",
+      "inLanguage": "fa-IR",
+      "publisher": {
+        "@id": "https://factorylab-assistant.netlify.app/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://factorylab-assistant.netlify.app/#app",
+      "name": "Smart Assistant Pro — سوپرآپ هوش مصنوعی دانشجویی و مهندسی فاکتوری لاب",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Telegram (Android, iOS, Windows, macOS, Web)",
+      "inLanguage": "fa",
+      "url": "https://factorylab-assistant.netlify.app/",
+      "downloadUrl": "https://t.me/ArefSmartAssist_bot?start=src_google",
+      "image": "https://factorylab-assistant.netlify.app/assets/og-cover.png",
+      "author": {
+        "@id": "https://factorylab-assistant.netlify.app/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "پلن رایگان + گردونه شانس هر ۴۸ ساعت",
+          "price": "0",
+          "priceCurrency": "IRR"
+        },
+        {
+          "@type": "Offer",
+          "name": "اشتراک VIP یک‌ماهه (نامحدود)",
+          "price": "700000",
+          "priceCurrency": "IRR"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "۷ حوزه تخصصی استودیو انجام پروژه مهندسی Factory Lab",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "طراحی برد الکترونیکی با Altium Designer (شماتیک، PCB، Gerber و BOM)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "برنامه‌نویسی PLC دلتا (WPLSoft / ISPSoft)، شبکه Modbus و طراحی HMI"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "برنامه‌نویسی Arduino، ESP32 و پروژه‌های رباتیک و IoT"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "طراحی صنعتی و مکانیکی سه‌بعدی با SolidWorks"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "پرینت قطعات مهندسی با پرینتر سه‌بعدی (3D Print)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "برنامه‌نویسی Python، ربات تلگرام و هوش مصنوعی"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "ادیت و تدوین ویدیو حرفه‌ای با Adobe Premiere Pro"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا برای استفاده از ربات هوش مصنوعی Smart Assistant Pro نیاز به فیلترشکن یا اکانت ChatGPT است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ تمام پردازش‌های هوش مصنوعی (موتور چند-API شامل Gemini و Groq)، تبدیل عکس جزوه به Word و PDF و استودیو کدنویسی مستقیم داخل تلگرام و بدون نیاز به اکانت خارجی یا تحریم‌شکن انجام می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیدی کانال تلگرام و پیج اینستاگرام رسمی Factory Lab چیست؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "کانال رسمی تلگرام فاکتوری لاب با آیدی @Factory_Lab، پیج رسمی اینستاگرام با آیدی @factorylab_ir و ربات رسمی سوپرآپ با آیدی @ArefSmartAssist_bot در دسترس هستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "روند ثبت و تضمین انجام پروژه‌های مهندسی و دانشجویی چگونه است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "پس از ارسال توضیحات پروژه، تحلیل اولیه توسط AI انجام و قیمت زیر نظر مدیریت تایید می‌شود. سپس قرارداد آنلاین رسمی با کد تایید و مهر دیجیتال SHA-256 صادر می‌گردد. پرداخت به صورت ۵۰٪ پیش‌پرداخت و ۵۰٪ هنگام تحویل همراه با یک نوبت اصلاح رایگان است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چطور کد تخفیف ۱۰ درصدی FACTORY را در ربات فعال کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "داخل ربات @ArefSmartAssist_bot وارد بخش فروشگاه / VIP شوید، دکمه ثبت کد تخفیف را بزنید و کد FACTORY را ارسال کنید تا ۱۰ درصد تخفیف فوری روی تمام پلن‌ها اعمال شود."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">پرش به محتوای اصلی</a>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient 3-Layer Visual Engine -->
+  <canvas id="ambientCanvas" class="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora-blob aurora-1"></div>
+    <div class="aurora-blob aurora-2"></div>
+    <div class="aurora-blob aurora-3"></div>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-cluster" href="/">
+        <span class="brand-avatar-ring">
+          <img src="/assets/bot-logo.webp" alt="لوگوی رسمی Smart Assistant Pro" width="44" height="44" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Smart Assistant Pro</span>
+          <span class="brand-sub">
+            <img src="/assets/factorylab-shield.webp" alt="" width="15" height="15" aria-hidden="true" />
+            <span>محصول رسمی Factory Lab</span>
+          </span>
+        </span>
+      </a>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#live-demo">دموی زنده</a></li>
+        <li><a href="#features">امکانات AI</a></li>
+        <li><a href="#projects">پروژه مهندسی</a></li>
+        <li><a href="#factory-lab">برند و شبکه‌های ما</a></li>
+        <li><a href="#pricing">تعرفه VIP</a></li>
+        <li><a href="#faq">سوالات متداول</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="nav-social-icon" href="https://t.me/Factory_Lab" target="_blank" rel="noopener noreferrer" aria-label="کانال تلگرام Factory Lab" title="کانال تلگرام @Factory_Lab">
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.2c.3-1.2-.8-2.1-1.9-1.7L2.8 9.2c-1.2.5-1.2 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.5 4.7 3.4c.9.7 2.2.2 2.4-.9l3-14.8zM9.2 13.7l8.3-5.2c.2-.1.5.2.3.4l-6.9 6.3-.3 2.8-1.4-4.3z"/></svg>
+        </a>
+        <a class="nav-social-icon ig" href="https://instagram.com/factorylab_ir" target="_blank" rel="noopener noreferrer" aria-label="پیج اینستاگرام Factory Lab" title="اینستاگرام @factorylab_ir">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="btn btn-prism btn-sm js-bot-cta" data-utm-suffix="nav" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">
+          شروع رایگان ↗
+        </a>
+        <button id="navToggle" class="nav-toggle" type="button" aria-label="باز کردن منوی ناوبری" aria-controls="navLinks" aria-expanded="false">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges-row">
+            <span class="live-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>نسخه V11 SuperApp آنلاین • بدون فیلترشکن</span>
+            </span>
+            <a class="fl-pill" href="#factory-lab">
+              <img src="/assets/factorylab-shield.webp" alt="" width="18" height="18" aria-hidden="true" />
+              <span class="en">FACTORY LAB</span>
+            </a>
+          </div>
+
+          <h1>
+            سوپرآپ <span class="prism-text">هوش مصنوعی، کدنویسی و پروژه مهندسی</span> مستقیم در تلگرام
+          </h1>
+
+          <p class="hero-desc">
+            ساخته‌شده توسط تیم <strong>فاکتوری لاب (Factory Lab)</strong>؛ بدون نیاز به اکانت ChatGPT یا تحریم‌شکن، عکس جزوه و ویس استاد را به <strong>Word و PDF استاندارد فارسی</strong> تبدیل کن، کدهای Python، Arduino و PLC دلتا را دیباگ کن و پروژه‌های مهندسی را با <strong>قرارداد دیجیتال SHA-256</strong> ثبت کن.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-prism btn-lg js-bot-cta" data-utm-suffix="hero" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">
+              <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.2c.3-1.2-.8-2.1-1.9-1.7L2.8 9.2c-1.2.5-1.2 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.5 4.7 3.4c.9.7 2.2.2 2.4-.9l3-14.8z"/></svg>
+              <span>ورود رایگان به ربات تلگرام</span>
+            </a>
+            <a class="btn btn-glass btn-lg" href="#projects">
+              <span>خدمات انجام پروژه مهندسی</span>
+            </a>
+          </div>
+
+          <!-- Official Factory Lab Quick Social Chips -->
+          <div class="hero-social-strip" aria-label="لینک‌های رسمی فاکتوری لاب">
+            <a class="social-chip" href="https://t.me/Factory_Lab" target="_blank" rel="noopener noreferrer">
+              <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.2c.3-1.2-.8-2.1-1.9-1.7L2.8 9.2c-1.2.5-1.2 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.5 4.7 3.4c.9.7 2.2.2 2.4-.9l3-14.8z"/></svg>
+              <span>کانال تلگرام: <strong class="en">@Factory_Lab</strong></span>
+            </a>
+            <a class="social-chip ig" href="https://instagram.com/factorylab_ir" target="_blank" rel="noopener noreferrer">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              <span>اینستاگرام: <strong class="en">@factorylab_ir</strong></span>
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="شاخص‌های کلیدی">
+            <div class="metric-box">
+              <span class="metric-val">24/7</span>
+              <span class="metric-lbl">موتور چند-API پایدار</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">7 حوزه</span>
+              <span class="metric-lbl">پروژه مهندسی رسمی</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">10% OFF</span>
+              <span class="metric-lbl">کد تخفیف <span class="mono">FACTORY</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Interactive Holographic Brand Showcase -->
+        <div class="hero-visual-col">
+          <div id="holoStage" class="holo-stage" aria-label="نمایش هولوگرافیک لوگوی رسمی Smart Assistant Pro">
+            <div class="orbit-ring orbit-1" aria-hidden="true"><span class="orbit-dot"></span></div>
+            <div class="orbit-ring orbit-2" aria-hidden="true"><span class="orbit-dot"></span></div>
+            <div class="orbit-ring orbit-3" aria-hidden="true"></div>
+
+            <div class="hero-logo-core">
+              <img src="/assets/bot-logo.webp" alt="لوگوی سه‌بعدی رسمی Smart Assistant Pro" width="186" height="186" fetchpriority="high" />
+            </div>
+
+            <div class="float-chip fc-1">
+              <span class="dot-c" aria-hidden="true"></span>
+              <span class="en">Gemini + Groq AI</span>
+            </div>
+            <div class="float-chip fc-2">
+              <span class="dot-v" aria-hidden="true"></span>
+              <span>جزوه‌ساز Word / PDF</span>
+            </div>
+            <div class="float-chip fc-3">
+              <span class="dot-g" aria-hidden="true"></span>
+              <span>قرارداد رسمی SHA-256</span>
+            </div>
+            <div class="float-chip fc-4">
+              <span class="dot-a" aria-hidden="true"></span>
+              <span class="en">Altium • PLC • CAD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INFINITE TECH MARQUEE ================= -->
+    <div class="tech-marquee" aria-label="تکنولوژی‌ها و نرم‌افزارهای تحت پوشش">
+      <div class="marquee-track">
+        <span class="marquee-pill"><span class="en">Python &amp; AI</span> • کدنویسی و دیباگ</span>
+        <span class="marquee-pill"><span class="en">Delta PLC</span> • WPLSoft / ISPSoft / HMI</span>
+        <span class="marquee-pill"><span class="en">Altium Designer</span> • طراحی PCB صنعتی</span>
+        <span class="marquee-pill"><span class="en">SolidWorks</span> • طراحی مکانیکی سه‌بعدی</span>
+        <span class="marquee-pill"><span class="en">Arduino / ESP32</span> • رباتیک و IoT</span>
+        <span class="marquee-pill"><span class="en">3D Printing</span> • پرینت قطعات مهندسی</span>
+        <span class="marquee-pill"><span class="en">Premiere Pro</span> • تدوین حرفه‌ای</span>
+        <span class="marquee-pill"><span class="en">Word &amp; PDF A4</span> • فونت لاله‌زار و وزیرمتن</span>
+        <!-- Duplicate set for seamless infinite loop -->
+        <span class="marquee-pill" aria-hidden="true"><span class="en">Python &amp; AI</span> • کدنویسی و دیباگ</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">Delta PLC</span> • WPLSoft / ISPSoft / HMI</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">Altium Designer</span> • طراحی PCB صنعتی</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">SolidWorks</span> • طراحی مکانیکی سه‌بعدی</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">Arduino / ESP32</span> • رباتیک و IoT</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">3D Printing</span> • پرینت قطعات مهندسی</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">Premiere Pro</span> • تدوین حرفه‌ای</span>
+        <span class="marquee-pill" aria-hidden="true"><span class="en">Word &amp; PDF A4</span> • فونت لاله‌زار و وزیرمتن</span>
+      </div>
+    </div>
+
+    <!-- ================= LIVE INTERACTIVE TELEGRAM DEMO ================= -->
+    <section id="live-demo" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">پیش‌نمایش تعاملی سوپرآپ</span>
+          <h2 class="sec-title">قبل از ورود، محیط هوشمند ربات را زنده ببین</h2>
+          <p class="sec-sub">روی هر ماژول کلیک کن تا خروجی واقعی ربات در استودیو کد، جزوه‌ساز، قرارداد پروژه و گردونه شانس را ببینی.</p>
+        </div>
+
+        <div class="tg-showcase-grid reveal">
+          <div class="tg-nav-col" role="tablist" aria-label="ماژول‌های ربات Smart Assistant Pro">
+            <button id="tab-code" class="tg-tab" type="button" role="tab" aria-selected="true" aria-controls="panel-code" tabindex="0">
+              <span class="tg-tab-icon" aria-hidden="true">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span>
+                <span class="tg-tab-title">استودیو کدنویسی و دیباگ AI</span>
+                <span class="tg-tab-sub">تولید، رفع ارور و بهینه‌سازی Python، ESP32 و PLC</span>
+              </span>
+            </button>
+
+            <button id="tab-notes" class="tg-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-notes" tabindex="-1">
+              <span class="tg-tab-icon" aria-hidden="true">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+              </span>
+              <span>
+                <span class="tg-tab-title">تبدیل عکس جزوه به Word و PDF</span>
+                <span class="tg-tab-sub">صفحه‌آرایی A4 با فونت لاله‌زار، وزیرمتن و روبیک</span>
+              </span>
+            </button>
+
+            <button id="tab-contract" class="tg-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-contract" tabindex="-1">
+              <span class="tg-tab-icon" aria-hidden="true">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </span>
+              <span>
+                <span class="tg-tab-title">قرارداد آنلاین پروژه مهندسی</span>
+                <span class="tg-tab-sub">مهر دیجیتال SHA-256، پرداخت ۵۰/۵۰ و اصلاح رایگان</span>
+              </span>
+            </button>
+
+            <button id="tab-wheel" class="tg-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-wheel" tabindex="-1">
+              <span class="tg-tab-icon" aria-hidden="true">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M3 12h18"/><path d="M5.6 5.6l12.8 12.8"/><path d="M18.4 5.6L5.6 18.4"/></svg>
+              </span>
+              <span>
+                <span class="tg-tab-title">گردونه شانس و پاداش رفرال</span>
+                <span class="tg-tab-sub">سهمیه رایگان AI، Word، کد تخفیف و VIP هدیه</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="glass-card tg-phone-shell">
+            <div class="tg-top">
+              <div class="tg-bot-meta">
+                <img src="/assets/bot-logo.webp" alt="آواتار Smart Assistant Pro" width="40" height="40" loading="lazy" />
+                <div>
+                  <span class="tg-name">Smart Assistant Pro</span>
+                  <span class="tg-status">● آنلاین • موتور چند-API فعال</span>
+                </div>
+              </div>
+              <span class="tg-ver-badge">V11 SUPERAPP</span>
+            </div>
+
+            <div class="tg-body">
+              <div id="panel-code" class="tg-panel" role="tabpanel" aria-labelledby="tab-code">
+                <div class="tg-msg-user">کد خواندن سنسور DHT22 با ESP32 و فرمان رله فن رو بدون delay مسدودکننده بنویس.</div>
+                <div class="tg-msg-bot">
+                  <strong>✅ خروجی بهینه‌شده استودیو کدنویسی:</strong>
+                  <pre class="code-snippet"><code>unsigned long lastTick = 0;
+if (millis() - lastTick &gt;= 2000) {
+  lastTick = millis();
+  float temp = dht.readTemperature();
+  if (!isnan(temp)) digitalWrite(FAN_RELAY, temp &gt;= 32.0);
+}</code></pre>
+                  <div class="tg-kbd">
+                    <a class="tg-kbd-btn js-bot-cta" data-utm-suffix="demo_code" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">باز کردن استودیو کد ↗</a>
+                    <a class="tg-kbd-btn js-bot-cta" data-utm-suffix="demo_doc" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">تبدیل به مستند PDF</a>
+                  </div>
+                </div>
+              </div>
+
+              <div id="panel-notes" class="tg-panel" role="tabpanel" aria-labelledby="tab-notes" hidden>
+                <div class="tg-msg-user">📸 [۴ صفحه عکس جزوه دست‌نویس مدار الکتریکی + ویس ۲۵ دقیقه‌ای ارسال شد]</div>
+                <div class="tg-msg-bot">
+                  <strong>📄 جزوه استاندارد A4 با موفقیت ساخته شد!</strong><br />
+                  تیترها با فونت <strong>لاله‌زار</strong>، متن فارسی با <strong>وزیرمتن</strong> و فرمول‌ها بدون هیچ بهم‌ریختگی آماده چاپ شدند.<br />
+                  📎 <span class="mono">Madar_Alaktriki_Pro.docx</span><br />
+                  📎 <span class="mono">Madar_Alaktriki_Pro.pdf</span>
+                  <div class="tg-kbd">
+                    <a class="tg-kbd-btn js-bot-cta" data-utm-suffix="demo_notes" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">تست رایگان جزوه‌ساز ↗</a>
+                    <a class="tg-kbd-btn js-bot-cta" data-utm-suffix="demo_voice" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">تست خلاصه ویس</a>
+                  </div>
+                </div>
+              </div>
+
+              <div id="panel-contract" class="tg-panel" role="tabpanel" aria-labelledby="tab-contract" hidden>
+                <div class="tg-msg-user">سفارش برنامه‌نویسی PLC دلتا DVP14SS2 + طراحی صفحات HMI برای خط بسته‌بندی</div>
+                <div class="tg-msg-bot">
+                  <strong>🛡 قرارداد دیجیتال پروژه آماده تایید است:</strong><br />
+                  • تحلیل فنی توسط AI و تایید قیمت توسط مدیریت<br />
+                  • پرداخت امن: <strong>۵۰٪ پیش‌پرداخت / ۵۰٪ هنگام تحویل</strong><br />
+                  • ضمانت: ۱ نوبت اصلاح رایگان + امضای <span class="mono">SHA-256</span>
+                  <div class="tg-kbd">
+                    <a class="tg-kbd-btn js-bot-cta" data-utm-suffix="demo_project" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت پروژه رایگان ↗</a>
+                    <a class="tg-kbd-btn" href="#projects">مشاهده ۷ حوزه تخصصی</a>
+                  </div>
+                </div>
+              </div>
+
+              <div id="panel-wheel" class="tg-panel" role="tabpanel" aria-labelledby="tab-wheel" hidden>
+                <div class="tg-msg-user">🎡 چرخش گردونه شانس امروز</div>
+                <div class="tg-msg-bot">
+                  <strong>🎉 تبریک! جایزه امروزت فعال شد:</strong><br />
+                  • <strong>+۵ سهمیه رایگان هوش مصنوعی</strong> به حسابت اضافه شد!<br />
+                  • با دعوت هر دوست جدید، فوراً <strong>۱ چرخش هدیه گردونه</strong> بدون محدودیت ۴۸ ساعته بگیر.
+                  <div class="tg-kbd">
+                    <a class="tg-kbd-btn js-bot-cta" data-utm-suffix="demo_wheel" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">چرخاندن گردونه شانس ↗</a>
+                    <a class="tg-kbd-btn" href="#pricing">کد تخفیف ۱۰٪ FACTORY</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BENTO FEATURES WITH ANIMATED SVG ART ================= -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">معماری نسل جدید</span>
+          <h2 class="sec-title">امکانات حرفه‌ای با گرافیک، سرعت و دقت مهندسی</h2>
+          <p class="sec-sub">چهار موتور یکپارچه داخل یک ربات تلگرام سبک، سریع و همیشه در دسترس.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Multi-API AI Coding Engine -->
+          <article class="glass-card bento-card wide reveal">
+            <div class="bento-graphic" aria-hidden="true">
+              <svg viewBox="0 0 460 140" fill="none">
+                <defs>
+                  <linearGradient id="gLine1" x1="0" y1="0" x2="460" y2="140" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38f2ff"/>
+                    <stop offset="50%" stop-color="#8b5cf6"/>
+                    <stop offset="100%" stop-color="#e879f9"/>
+                  </linearGradient>
+                </defs>
+                <path class="svg-flow" d="M85 38 C160 38, 165 70, 222 70" stroke="url(#gLine1)" stroke-width="2.5"/>
+                <path class="svg-flow-slow" d="M85 102 C160 102, 165 70, 222 70" stroke="url(#gLine1)" stroke-width="2.5"/>
+                <path class="svg-flow" d="M262 70 C310 70, 315 38, 372 38" stroke="#38f2ff" stroke-width="2.5"/>
+                <path class="svg-flow" d="M262 70 C310 70, 315 102, 372 102" stroke="#e879f9" stroke-width="2.5"/>
+                <rect x="16" y="18" width="96" height="40" rx="12" fill="#0d1738" stroke="#38f2ff" stroke-opacity="0.6"/>
+                <text x="64" y="43" fill="#a5f3fc" font-family="Rubik,sans-serif" font-size="13" font-weight="700" text-anchor="middle">GEMINI AI</text>
+                <rect x="16" y="82" width="96" height="40" rx="12" fill="#0d1738" stroke="#8b5cf6" stroke-opacity="0.65"/>
+                <text x="64" y="107" fill="#ddd6fe" font-family="Rubik,sans-serif" font-size="13" font-weight="700" text-anchor="middle">GROQ FAST</text>
+                <circle class="svg-pulse" cx="242" cy="70" r="32" fill="#38f2ff" fill-opacity="0.12" stroke="url(#gLine1)" stroke-width="2"/>
+                <text x="242" y="75" fill="#fff" font-family="Rubik,sans-serif" font-size="12" font-weight="700" text-anchor="middle">V11 CORE</text>
+                <rect x="352" y="18" width="94" height="40" rx="12" fill="#0d1738" stroke="#34d399" stroke-opacity="0.65"/>
+                <text x="399" y="43" fill="#6ee7b7" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700" text-anchor="middle">&lt;/Code&gt;</text>
+                <rect x="352" y="82" width="94" height="40" rx="12" fill="#0d1738" stroke="#e879f9" stroke-opacity="0.65"/>
+                <text x="399" y="107" fill="#f5d0fe" font-family="Rubik,sans-serif" font-size="12" font-weight="700" text-anchor="middle">DEBUG OK</text>
+              </svg>
+            </div>
+            <div>
+              <h3>استودیو کدنویسی و موتور چند-API بدون قطعی</h3>
+              <p>ترکیب هوشمند کلیدهای Gemini و Groq با سوییچ خودکار؛ کدنویسی از صفر، رفع ارور از روی کد یا اسکرین‌شات و تولید مستند فنی برای Python، C/C++، Arduino/ESP32 و PLC دلتا.</p>
+            </div>
+            <div class="tag-row">
+              <span class="mini-tag en">Python</span>
+              <span class="mini-tag en">C / C++</span>
+              <span class="mini-tag en">ESP32 &amp; Arduino</span>
+              <span class="mini-tag en">Delta PLC</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Word & PDF Smart Formatter -->
+          <article class="glass-card bento-card narrow reveal">
+            <div class="bento-graphic" aria-hidden="true">
+              <svg viewBox="0 0 320 140" fill="none">
+                <rect x="92" y="14" width="136" height="112" rx="14" fill="#0c1534" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.8"/>
+                <rect x="128" y="28" width="84" height="10" rx="5" fill="#38f2ff" fill-opacity="0.85"/>
+                <rect x="110" y="48" width="102" height="6" rx="3" fill="#94a3b8" fill-opacity="0.45"/>
+                <rect x="124" y="62" width="88" height="6" rx="3" fill="#94a3b8" fill-opacity="0.35"/>
+                <rect x="112" y="76" width="100" height="6" rx="3" fill="#94a3b8" fill-opacity="0.45"/>
+                <rect x="138" y="90" width="74" height="6" rx="3" fill="#e879f9" fill-opacity="0.6"/>
+                <rect class="svg-scan" x="86" y="22" width="148" height="3" rx="2" fill="#38f2ff"/>
+                <rect x="16" y="46" width="58" height="28" rx="9" fill="#064e3b" stroke="#34d399"/>
+                <text x="45" y="64" fill="#a7f3d0" font-family="Rubik,sans-serif" font-size="11" font-weight="700" text-anchor="middle">DOCX</text>
+                <rect x="246" y="64" width="58" height="28" rx="9" fill="#3b0764" stroke="#e879f9"/>
+                <text x="275" y="82" fill="#f5d0fe" font-family="Rubik,sans-serif" font-size="11" font-weight="700" text-anchor="middle">PDF A4</text>
+              </svg>
+            </div>
+            <div>
+              <h3>جزوه‌ساز Word و PDF استاندارد فارسی</h3>
+              <p>عکس جزوه دست‌نویس یا ویس کلاس را بفرست؛ خروجی مرتب A4 با فونت لاله‌زار، وزیرمتن و روبیک تحویل بگیر.</p>
+            </div>
+            <div class="tag-row">
+              <span class="mini-tag">تبدیل عکس به Word</span>
+              <span class="mini-tag">خلاصه ویس کلاس</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Spin Wheel & Referrals -->
+          <article class="glass-card bento-card narrow reveal">
+            <div class="bento-graphic" aria-hidden="true">
+              <svg viewBox="0 0 320 140" fill="none">
+                <g class="svg-wheel-spin">
+                  <circle cx="160" cy="70" r="48" fill="#0b132e" stroke="#38f2ff" stroke-width="2.5"/>
+                  <path d="M160 70 L160 22 A48 48 0 0 1 208 70 Z" fill="#38f2ff" fill-opacity="0.22"/>
+                  <path d="M160 70 L208 70 A48 48 0 0 1 160 118 Z" fill="#8b5cf6" fill-opacity="0.28"/>
+                  <path d="M160 70 L160 118 A48 48 0 0 1 112 70 Z" fill="#e879f9" fill-opacity="0.24"/>
+                  <path d="M160 70 L112 70 A48 48 0 0 1 160 22 Z" fill="#fbbf24" fill-opacity="0.24"/>
+                  <line x1="160" y1="22" x2="160" y2="118" stroke="#e2e8f0" stroke-opacity="0.25"/>
+                  <line x1="112" y1="70" x2="208" y2="70" stroke="#e2e8f0" stroke-opacity="0.25"/>
+                  <circle cx="160" cy="70" r="12" fill="#050814" stroke="#fbbf24" stroke-width="2.5"/>
+                </g>
+                <polygon points="160,12 153,24 167,24" fill="#fbbf24"/>
+              </svg>
+            </div>
+            <div>
+              <h3>گردونه شانس و سیستم رفرال هوشمند</h3>
+              <p>هر ۴۸ ساعت گردونه را بچرخان و سهمیه رایگان AI، تبدیل Word، کد تخفیف یا VIP هدیه برنده شو.</p>
+            </div>
+            <div class="tag-row">
+              <span class="mini-tag">چرخش هر ۴۸ ساعت</span>
+              <span class="mini-tag">پاداش فوری دعوت دوست</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Radar, Vault & 77+ Tools Directory -->
+          <article class="glass-card bento-card wide reveal">
+            <div class="bento-graphic" aria-hidden="true">
+              <svg viewBox="0 0 460 140" fill="none">
+                <circle cx="230" cy="70" r="54" stroke="#38f2ff" stroke-opacity="0.24" stroke-width="1.4"/>
+                <circle cx="230" cy="70" r="36" stroke="#8b5cf6" stroke-opacity="0.34" stroke-width="1.4"/>
+                <circle cx="230" cy="70" r="18" stroke="#e879f9" stroke-opacity="0.45" stroke-width="1.4"/>
+                <g class="svg-radar-sweep">
+                  <path d="M230 70 L230 16 A54 54 0 0 1 278 44 Z" fill="#38f2ff" fill-opacity="0.22"/>
+                  <line x1="230" y1="70" x2="230" y2="16" stroke="#38f2ff" stroke-width="2"/>
+                </g>
+                <circle class="svg-pulse" cx="255" cy="48" r="4" fill="#34d399"/>
+                <circle class="svg-pulse" cx="204" cy="86" r="4" fill="#e879f9"/>
+                <rect x="26" y="48" width="118" height="44" rx="12" fill="#0d1738" stroke="#34d399" stroke-opacity="0.45"/>
+                <text x="85" y="75" fill="#a7f3d0" font-family="Vazirmatn,sans-serif" font-size="12" font-weight="700" text-anchor="middle">رادار کلاسی هوشمند</text>
+                <rect x="316" y="48" width="118" height="44" rx="12" fill="#0d1738" stroke="#38f2ff" stroke-opacity="0.45"/>
+                <text x="375" y="75" fill="#a5f3fc" font-family="Vazirmatn,sans-serif" font-size="12" font-weight="700" text-anchor="middle">مرجع ۷۷+ سایت</text>
+              </svg>
+            </div>
+            <div>
+              <h3>گاوصندوق جزوات، رادار کلاسی و مرجع ۷۷ سایت کاربردی</h3>
+              <p>برنامه هفتگی کلاس‌ها را ثبت کن تا ربات سر ساعت یادآوری کند، جزوه‌ها را امن آرشیو کن و به فهرست ابزارها و مراجع مهندسی دسترسی فوری داشته باش.</p>
+            </div>
+            <div class="tag-row">
+              <span class="mini-tag">یادآور خودکار کلاس</span>
+              <span class="mini-tag">آرشیو شخصی PDF</span>
+              <span class="mini-tag">مرجع ۷۷ سایت مهندسی</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7 ENGINEERING PROJECT SERVICES ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">استودیو انجام پروژه Factory Lab</span>
+          <h2 class="sec-title">۷ حوزه تخصصی مهندسی با قرارداد آنلاین رسمی</h2>
+          <p class="sec-sub">برآورد رایگان با AI، تایید قیمت زیر نظر مدیریت، پرداخت امن ۵۰/۵۰ و یک نوبت اصلاح رایگان همراه با امضای SHA-256.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+                </span>
+                <span class="service-badge">PCB &amp; Hardware</span>
+              </div>
+              <h3>طراحی برد الکترونیکی (Altium Designer)</h3>
+              <p>رسم شماتیک مهندسی، طراحی PCB یک‌لایه تا چندلایه، رعایت قوانین نویز و جریان بالا + خروجی کامل چاپخانه (Gerber، BOM، 3D STEP).</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_altium" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش Altium ←</a>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 9h4M6 15h4M14 9h4M14 15h4M12 4v16"/></svg>
+                </span>
+                <span class="service-badge">Automation</span>
+              </div>
+              <h3>برنامه‌نویسی PLC دلتا و طراحی HMI</h3>
+              <p>برنامه‌نویسی Ladder در WPLSoft و ISPSoft برای سری‌های DVP/AS دلتا، طراحی گرافیکی HMI در DOPSoft، آلارم‌ها و شبکه Modbus.</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_plc" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش PLC دلتا ←</a>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+                </span>
+                <span class="service-badge">Embedded &amp; IoT</span>
+              </div>
+              <h3>برنامه‌نویسی Arduino، ESP32 و رباتیک</h3>
+              <p>کدنویسی تمیز C/C++، راه‌اندازی سنسورها، درایور موتور و ارتباطات وایرلس + نقشه سیم‌کشی و شبیه‌سازی کامل در Proteus یا Wokwi.</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_arduino" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش Arduino ←</a>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </span>
+                <span class="service-badge">CAD &amp; 3D</span>
+              </div>
+              <h3>طراحی صنعتی و مکانیکی (SolidWorks)</h3>
+              <p>مدل‌سازی دقیق قطعات، مونتاژ (Assembly)، نقشه‌کشی فنی ۲بعدی و خروجی استاندارد STL/STEP آماده ساخت و ماشین‌کاری.</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_solidworks" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش SolidWorks ←</a>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                </span>
+                <span class="service-badge">3D Prototyping</span>
+              </div>
+              <h3>پرینت قطعات با پرینتر سه‌بعدی (3D Print)</h3>
+              <p>چاپ قطعات رباتیک، باکس مدار و نمونه‌های صنعتی با دقت بالا به همراه مشاوره انتخاب زاویه چاپ و استحکام مناسب.</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_3dprint" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش پرینت سه‌بعدی ←</a>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </span>
+                <span class="service-badge">Software &amp; AI</span>
+              </div>
+              <h3>برنامه‌نویسی Python و ربات تلگرام</h3>
+              <p>ساخت ربات‌های هوشمند تلگرام، اسکریپت‌های اتوماسیون، پروژه‌های دانشگاهی و اتصال به APIهای هوش مصنوعی.</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_python" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش Python ←</a>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div>
+              <div class="service-head">
+                <span class="svc-icon-box" aria-hidden="true">
+                  <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                </span>
+                <span class="service-badge">Video Editing</span>
+              </div>
+              <h3>ادیت ویدیو حرفه‌ای (Premiere Pro)</h3>
+              <p>تدوین سریع و استاندارد ریلز اینستاگرام، ویدیوهای یوتیوب، موشن‌گرافیک متنی و زیرنویس پویا برای رشد پیج و کانال.</p>
+            </div>
+            <a class="service-cta js-bot-cta" data-utm-suffix="svc_premiere" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">ثبت سفارش تدوین ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FACTORY LAB BRAND & OFFICIAL CHANNELS HUB ================= -->
+    <section id="factory-lab" class="section">
+      <div class="container">
+        <div class="brand-hub reveal">
+          <div class="brand-hub-top">
+            <div class="fl-emblem-stage">
+              <img src="/assets/factorylab-logo.webp" alt="لوگوی رسمی Factory Lab Intelligent Systems" width="210" height="242" loading="lazy" />
+            </div>
+
+            <div class="brand-hub-copy">
+              <span class="sec-eyebrow">اکوسیستم رسمی فاکتوری لاب</span>
+              <h2><span class="en">FACTORY LAB</span> — سیستم‌های هوشمند، اتوماسیون و هوش مصنوعی</h2>
+              <p>
+                <strong>فاکتوری لاب</strong> آزمایشگاه تخصصی مهندسی، اتوماسیون صنعتی (PLC دلتا و HMI)، الکترونیک و ابزارهای هوش مصنوعی کاربردی است. ربات <strong>Smart Assistant Pro</strong> محصول رسمی همین تیم است تا دانشجویان، تکنسین‌ها و مهندسان سریع‌تر یاد بگیرند، کد بزنند و پروژه‌های واقعی اجرا کنند.
+              </p>
+              <div class="brand-pillars">
+                <span class="pillar-chip">آموزش کاربردی PLC دلتا و HMI</span>
+                <span class="pillar-chip">هوش مصنوعی در صنعت و مهندسی</span>
+                <span class="pillar-chip">ابزارها و چک‌لیست‌های رایگان</span>
+                <span class="pillar-chip">پشتیبانی مستقیم تیم فنی</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="channels-grid">
+            <!-- Official Instagram Page -->
+            <article class="glass-card channel-card ig-page">
+              <div>
+                <div class="channel-head">
+                  <span class="channel-avatar">
+                    <svg class="ic ic-lg" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#f472b6" stroke="none"/></svg>
+                  </span>
+                  <div>
+                    <span class="channel-title">پیج رسمی اینستاگرام فکتوری لاب</span>
+                    <span class="channel-handle">@factorylab_ir</span>
+                  </div>
+                </div>
+                <p>ریلزهای کوتاه و کاربردی آموزش PLC دلتا، عیب‌یابی صنعتی، طراحی HMI، هوش مصنوعی در اتوماسیون و معرفی قابلیت‌های جدید ربات.</p>
+              </div>
+              <div class="channel-actions">
+                <a class="btn btn-ig btn-sm btn-main-act" href="https://instagram.com/factorylab_ir" target="_blank" rel="noopener noreferrer">
+                  ورود به اینستاگرام ↗
+                </a>
+                <button class="btn btn-glass btn-sm copy-handle-btn" type="button" data-copy-text="@factorylab_ir" data-copy-msg="آیدی اینستاگرام @factorylab_ir کپی شد!" aria-label="کپی آیدی اینستاگرام" title="کپی آیدی @factorylab_ir">
+                  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Official Telegram Channel -->
+            <article class="glass-card channel-card tg-channel">
+              <div>
+                <div class="channel-head">
+                  <span class="channel-avatar">
+                    <img src="/assets/factorylab-shield.webp" alt="لوگوی کانال تلگرام Factory Lab" width="40" height="40" loading="lazy" />
+                  </span>
+                  <div>
+                    <span class="channel-title">کانال رسمی تلگرام فکتوری لاب</span>
+                    <span class="channel-handle">@Factory_Lab</span>
+                  </div>
+                </div>
+                <p>فایل‌های PDF چک‌لیست عیب‌یابی، سورس‌کدها، کدهای تخفیف دوره‌ای VIP، اخبار آپدیت‌های Smart Assistant Pro و آموزش‌های فنی.</p>
+              </div>
+              <div class="channel-actions">
+                <a class="btn btn-glass btn-sm btn-main-act" href="https://t.me/Factory_Lab" target="_blank" rel="noopener noreferrer">
+                  عضویت در کانال تلگرام ↗
+                </a>
+                <button class="btn btn-glass btn-sm copy-handle-btn" type="button" data-copy-text="@Factory_Lab" data-copy-msg="آیدی کانال تلگرام @Factory_Lab کپی شد!" aria-label="کپی آیدی کانال تلگرام" title="کپی آیدی @Factory_Lab">
+                  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Official Telegram Bot -->
+            <article class="glass-card channel-card bot-card">
+              <div>
+                <div class="channel-head">
+                  <span class="channel-avatar">
+                    <img src="/assets/bot-logo.webp" alt="لوگوی ربات Smart Assistant Pro" width="40" height="40" loading="lazy" />
+                  </span>
+                  <div>
+                    <span class="channel-title">ربات رسمی Smart Assistant Pro</span>
+                    <span class="channel-handle">@ArefSmartAssist_bot</span>
+                  </div>
+                </div>
+                <p>سوپرآپ ۲۴ ساعته هوش مصنوعی، استودیو کدنویسی، جزوه‌ساز Word/PDF، گردونه شانس و ثبت سفارش پروژه مهندسی مستقیم در تلگرام.</p>
+              </div>
+              <div class="channel-actions">
+                <a class="btn btn-prism btn-sm btn-main-act js-bot-cta" data-utm-suffix="brand_hub" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">
+                  اجرای ربات ↗
+                </a>
+                <button class="btn btn-glass btn-sm copy-handle-btn" type="button" data-copy-text="@ArefSmartAssist_bot" data-copy-msg="آیدی ربات @ArefSmartAssist_bot کپی شد!" aria-label="کپی آیدی ربات" title="کپی آیدی @ArefSmartAssist_bot">
+                  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING & PROMO ================= -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">تعرفه شفاف و دانشجویی</span>
+          <h2 class="sec-title">رایگان شروع کن؛ هر وقت خواستی نامحدود شو</h2>
+          <p class="sec-sub">همراه با صدور فاکتور رسمی PDF فارسی و کد تخفیف اختصاصی مخاطبان فاکتوری لاب.</p>
+        </div>
+
+        <div class="promo-bar reveal">
+          <div class="promo-text">
+            <strong>🎁 هدیه ویژه مخاطبان Factory Lab: ۱۰٪ تخفیف روی تمام پلن‌های VIP</strong>
+            <span>کد زیر را کپی کن و داخل بخش «فروشگاه / VIP» ربات وارد کن تا تخفیف آنی اعمال شود.</span>
+          </div>
+          <div class="promo-copy-wrap">
+            <span class="promo-code">FACTORY</span>
+            <button class="btn btn-gold btn-sm" type="button" data-copy-text="FACTORY" data-copy-msg="کد تخفیف FACTORY کپی شد! داخل فروشگاه ربات بزن.">کپی کد تخفیف</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="glass-card price-card reveal">
+            <div>
+              <h3>پلن رایگان (تست و گردونه)</h3>
+              <div class="price-amount">۰ تومان <small>همیشگی و بدون نیاز به کارت</small></div>
+              <ul class="price-list">
+                <li>سهمیه تست رایگان هوش مصنوعی و جزوه‌ساز</li>
+                <li>گردونه شانس رایگان هر ۴۸ ساعت</li>
+                <li>۱ چرخش هدیه با هر دعوت دوست</li>
+                <li>مشاوره و برآورد رایگان پروژه‌های مهندسی</li>
+              </ul>
+            </div>
+            <a class="btn btn-glass js-bot-cta" data-utm-suffix="plan_free" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">شروع رایگان</a>
+          </article>
+
+          <article class="glass-card price-card featured reveal">
+            <div>
+              <span class="plan-badge">🔥 محبوب‌ترین انتخاب دانشجویان</span>
+              <h3>اشتراک VIP یک‌ماهه</h3>
+              <div class="price-amount">۷۰,۰۰۰ تومان <small>۶۳,۰۰۰ تومان با کد تخفیف FACTORY</small></div>
+              <ul class="price-list">
+                <li>دسترسی نامحدود به هاب AI و استودیو کدنویسی</li>
+                <li>تبدیل نامحدود عکس جزوه و ویس به Word/PDF</li>
+                <li>اولویت سرعت روی موتور چند-API بدون صف</li>
+                <li>صدور پیش‌فاکتور و رسید رسمی PDF</li>
+              </ul>
+            </div>
+            <a class="btn btn-prism js-bot-cta" data-utm-suffix="plan_1m" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">فعال‌سازی VIP یک‌ماهه ↗</a>
+          </article>
+
+          <article class="glass-card price-card reveal">
+            <div>
+              <span class="plan-badge">💎 بیشترین صرفه‌جویی ترمی</span>
+              <h3>اشتراک VIP سه‌ماهه</h3>
+              <div class="price-amount">۲۰۰,۰۰۰ تومان <small>۱۸۰,۰۰۰ تومان با کد تخفیف FACTORY</small></div>
+              <ul class="price-list">
+                <li>تمام امکانات نامحدود VIP برای یک ترم کامل</li>
+                <li>صرفه‌جویی ویژه نسبت به تمدید ماهانه</li>
+                <li>پشتیبانی اختصاصی داخل ربات</li>
+                <li>قابل تمدید با کد تخفیف FACTORY</li>
+              </ul>
+            </div>
+            <a class="btn btn-glass js-bot-cta" data-utm-suffix="plan_3m" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">فعال‌سازی VIP سه‌ماهه</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">پاسخ شفاف به پرسش‌های شما</span>
+          <h2 class="sec-title">سوالات متداول</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>آیا برای استفاده از ابزارهای هوش مصنوعی ربات نیاز به فیلترشکن یا اکانت ChatGPT است؟</summary>
+            <p>خیر؛ کل پردازش‌ها روی سرور اختصاصی چند-API ربات (متصل به Gemini و Groq) انجام می‌شود و شما بدون اکانت خارجی یا تحریم‌شکن، مستقیم داخل تلگرام خروجی متن، کد، فایل Word و PDF تحویل می‌گیرید.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>آیدی‌های رسمی کانال تلگرام، اینستاگرام و ربات Factory Lab چیست؟</summary>
+            <p>ربات رسمی سوپرآپ <strong class="en">@ArefSmartAssist_bot</strong>، کانال رسمی تلگرام <strong class="en">@Factory_Lab</strong> و پیج رسمی اینستاگرام <strong class="en">@factorylab_ir</strong> هستند. لینک مستقیم هر سه در بخش «اکوسیستم فاکتوری لاب» همین صفحه قرار دارد.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>روند تضمین کیفیت و امنیت مالی پروژه‌های مهندسی چطور است؟</summary>
+            <p>پس از بررسی فنی و تایید قیمت زیر نظر مدیریت، قرارداد آنلاین رسمی با کد تایید و امضای دیجیتال SHA-256 صادر می‌شود. پرداخت به‌صورت ۵۰٪ پیش‌پرداخت و ۵۰٪ هنگام تحویل نهایی همراه با یک نوبت اصلاح رایگان است.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>چطور کد تخفیف ۱۰ درصدی FACTORY را اعمال کنم؟</summary>
+            <p>داخل ربات <span class="en">@ArefSmartAssist_bot</span> وارد بخش «فروشگاه / تمدید VIP» شوید، دکمه «ثبت کد تخفیف» را بزنید و عبارت <span class="mono">FACTORY</span> را ارسال کنید تا ۱۰ درصد تخفیف فوری روی پلن انتخابی شما اعمال شود.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="final-cta reveal">
+          <div class="final-cta-logos">
+            <img src="/assets/bot-logo.webp" alt="لوگوی Smart Assistant Pro" width="34" height="34" loading="lazy" />
+            <span>×</span>
+            <img src="/assets/factorylab-shield.webp" alt="لوگوی Factory Lab" width="34" height="34" loading="lazy" />
+          </div>
+          <h2>آماده‌ای با <span class="prism-text">Smart Assistant Pro</span> سرعت کارت را ۱۰ برابر کنی؟</h2>
+          <p>همین الان رایگان وارد ربات شو، گردونه شانس امروزت را بچرخان و برای آموزش‌های روزانه به کانال و پیج فاکتوری لاب بپیوند.</p>
+          <div class="hero-ctas centered">
+            <a class="btn btn-prism btn-lg js-bot-cta" data-utm-suffix="footer_cta" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">
+              شروع رایگان در ربات تلگرام ↗
+            </a>
+            <a class="btn btn-glass btn-lg" href="https://t.me/Factory_Lab" target="_blank" rel="noopener noreferrer">
+              کانال تلگرام <span class="en">@Factory_Lab</span>
+            </a>
+            <a class="btn btn-ig btn-lg" href="https://instagram.com/factorylab_ir" target="_blank" rel="noopener noreferrer">
+              اینستاگرام <span class="en">@factorylab_ir</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/factorylab-shield.webp" alt="Factory Lab" width="34" height="34" loading="lazy" />
+        <div>
+          توسعه‌یافته توسط <strong class="en">Factory Lab — Intelligent Systems</strong><br />
+          ربات: <strong class="en">@ArefSmartAssist_bot</strong> • کانال: <strong class="en">@Factory_Lab</strong> • اینستاگرام: <strong class="en">@factorylab_ir</strong>
+        </div>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#features">امکانات AI</a></li>
+        <li><a href="#projects">پروژه‌های مهندسی</a></li>
+        <li><a href="#factory-lab">برند فاکتوری لاب</a></li>
+        <li><a href="https://t.me/Factory_Lab" target="_blank" rel="noopener noreferrer">تلگرام</a></li>
+        <li><a href="https://instagram.com/factorylab_ir" target="_blank" rel="noopener noreferrer">اینستاگرام</a></li>
+        <li><a href="/sitemap.xml">نقشه سایت</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="mobile-sticky-cta">
+    <a class="btn btn-prism js-bot-cta" data-utm-suffix="mobile_bar" href="https://t.me/ArefSmartAssist_bot?start=src_google" target="_blank" rel="noopener noreferrer">
+      شروع رایگان در ربات Smart Assistant Pro ↗
+    </a>
+  </div>
+
+  <!-- Live Toast Feedback -->
+  <div id="appToast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/app.js?v=12.0" defer></script>
+</body>
+</html>
